@@ -6,7 +6,9 @@ Flask 서버가 카메라 영상 처리와 GPIO 하드웨어 제어를 함께 �
 
 ## 🎥 시연 영상 및 화면
 
-> 시연 영상과 실제 실행 화면 추가 예정
+[![시연 영상](https://img.youtube.com/vi/UPD8EeMn8VQ/hqdefault.jpg)](https://youtu.be/UPD8EeMn8VQ)
+
+▶ 시연 영상: https://youtu.be/UPD8EeMn8VQ
 
 | 화면 | 소개 |
 |------|------|
